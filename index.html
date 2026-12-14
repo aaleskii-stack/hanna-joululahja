@@ -166,5 +166,6 @@ document.getElementById('back').addEventListener('click',()=>{
 try{const saved=localStorage.getItem('joululahja2026-valinta-v2');if(saved!==null&&/^\d+$/.test(saved))selectTrip(Number(saved),false);}catch(e){}
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const snow=document.getElementById('snow');for(let i=0;i<24;i++){const flake=document.createElement('span');flake.className='flake';flake.textContent=i%3===0?'✧':'·';flake.style.left=(i*37%100)+'%';flake.style.fontSize=(10+i*7%14)+'px';flake.style.animationDuration=(9+i%8)+'s';flake.style.animationDelay=-(i*1.7%14)+'s';snow.append(flake);}}
 </script>
+<script src="joululahja-lisays.js"></script>
 </body>
 </html>
