@@ -55,6 +55,14 @@
       line-height:1.15 !important;
     }
     @media (max-width:700px) {
+      /* Mobiilissa lahjan avausnäkymän takana ei piirretä lainkaan sivun sisältöä. */
+      body.hanna-gift-active > :not(.hanna-gift-screen) { display:none !important; }
+      body.hanna-gift-active .hanna-gift-screen {
+        background-color:#173b32 !important;
+        background-image:radial-gradient(circle at top, #2a5748 0%, #173b32 48%, #102c25 100%) !important;
+        opacity:1 !important; visibility:visible !important;
+        backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+      }
       body.hanna-photos-ready .hero { min-height:58vh !important; min-height:58svh !important; }
       body.hanna-photos-ready .hero-inner { padding:16px 54px 16px 12px !important; }
       body.hanna-photos-ready .hero h1 { font-size:clamp(1.15rem,5.2vw,1.65rem) !important; }
